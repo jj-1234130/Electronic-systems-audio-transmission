@@ -2,7 +2,7 @@
 import socket
 import struct
 
-PI4_IP = "172.17.80.1"  # Replace with Pi 4 IP
+PI4_IP = "192.168.0.247"  # Replace with Pi 4 IP
 PORT = 5000
 
 PACKET_SIZE = 4096
